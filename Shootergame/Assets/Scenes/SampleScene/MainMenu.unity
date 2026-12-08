@@ -2153,25 +2153,25 @@ MonoBehaviour:
 
     Aldrine Sumapad
 
-    
+
 
     <color=#FFD36B>ENGINE</color>
 
     Unity 6
 
-    
+
 
     <color=#FFD36B>CHARACTERS AND ANIMATIONS</color>
 
     Mixamo by Adobe (mixamo.com)
 
-    
+
 
     <color=#FFD36B>ENVIRONMENT</color>
 
     Military Base Pack by Tiny Teacup Studio
 
-    
+
 
     <color=#FFD36B>PORTAL</color>
 
@@ -2179,11 +2179,11 @@ MonoBehaviour:
 
     CC Attribution
 
-    
 
-    
 
-    
+
+
+
 
     <color=#FFD36B>FONTS</color>
 
@@ -2191,28 +2191,28 @@ MonoBehaviour:
 
     Rajdhani by Indian Type Foundry (SIL Open Font License)
 
-    
+
 
     <color=#FFD36B>SOUND EFFECTS AND MUSIC</color>
 
     Pixabay.com
 
 
-    
 
-    
+
+
 
     <color=#FFD36B>UI ART</color>
 
     Generated with AI image tools and edited by the developer
 
-    
+
 
     <color=#FFD36B>SPECIAL THANKS</color>
 
     Sir Alexsander James C. Capilit
 
-    
+
 
     Thank you for playing!'
   m_isRightToLeft: 0
@@ -2537,7 +2537,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 120, y: -90}
+  m_AnchoredPosition: {x: 120, y: -60}
   m_SizeDelta: {x: 1100, y: 180}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1162069114
@@ -3853,7 +3853,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 126, y: -270}
+  m_AnchoredPosition: {x: 126, y: -220}
   m_SizeDelta: {x: 1100, y: 50}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &2122210043
