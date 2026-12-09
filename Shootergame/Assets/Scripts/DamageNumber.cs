@@ -67,7 +67,7 @@ public class DamageNumber : MonoBehaviour
         float popProgress = Mathf.Clamp01(elapsed / Mathf.Max(0.01f, popDuration));
         float pop = EaseOutBack(popProgress);
         float peakScale = 1f + Mathf.Clamp(popScale - 1f, 0f, 1f) * 0.2f;
-        float scale = Mathf.Lerp(0.72f, peakScale, pop);
+        float scale = Mathf.LerpUnclamped(0.72f, peakScale, pop);
         transform.localScale = baseScale * scale;
 
         if (text != null)
