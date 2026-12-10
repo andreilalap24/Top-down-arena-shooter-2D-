@@ -97,6 +97,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
   speed: 20
   lifetime: 3
+  damage: 10
 --- !u!1001 &4242700675351370635
 PrefabInstance:
   m_ObjectHideFlags: 0

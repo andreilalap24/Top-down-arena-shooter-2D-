@@ -19,17 +19,31 @@ public class Health : MonoBehaviour
 
         current -= amount;
 
-        if (FeedbackManager.I != null)
-            FeedbackManager.I.OnDamage(this, amount);
-
-        if (current <= 0)
+        try
         {
-            current = 0;
-            dead = true;
-            AudioManager.OnDeath(this);
-            onDeath.Invoke();
-            if (destroyOnDeath) Destroy(gameObject, destroyDelay);
+            if (FeedbackManager.I != null)
+                FeedbackManager.I.OnDamage(this, amount);
         }
+        catch (System.Exception e) { Debug.LogException(e); }
+
+        if (current <= 0) Die();
+    }
+
+    void Die()
+    {
+        current = 0;
+        dead = true;
+
+        if (GetComponent<BossSkills>() != null)
+            Debug.Log("BOSS DIED");
+
+        try { AudioManager.OnDeath(this); }
+        catch (System.Exception e) { Debug.LogException(e); }
+
+        try { onDeath.Invoke(); }
+        catch (System.Exception e) { Debug.LogException(e); }
+
+        if (destroyOnDeath) Destroy(gameObject, destroyDelay);
     }
 
     public void Scale(float mult)

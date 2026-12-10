@@ -53,6 +53,8 @@ public class LevelManager : MonoBehaviour
     public void NextStage()
     {
         stageIndex++;
+        ClearLeftovers();
+        portal.SetActive(false);
         portal.SetActive(false);
 
         CharacterController cc = player.GetComponent<CharacterController>();
@@ -90,6 +92,15 @@ public class LevelManager : MonoBehaviour
         }
     }
 
+    void ClearLeftovers()
+    {
+        foreach (XPOrb o in FindObjectsByType<XPOrb>(FindObjectsSortMode.None))
+            Destroy(o.gameObject);
+
+        foreach (CrackDecal c in FindObjectsByType<CrackDecal>(FindObjectsSortMode.None))
+            Destroy(c.gameObject);
+    }
+    
     void SpawnBoss()
     {
         SetText("BOSS FIGHT!");

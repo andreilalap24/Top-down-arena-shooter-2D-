@@ -7,6 +7,7 @@ public class BossBarUI : MonoBehaviour
     public GameObject root;     // ang BossBar object
     public Slider slider;       // ang Slider component ng BossBar
     public TMP_Text label;      // ang BossLabel
+    public TMP_Text hpText;     // opsyonal: "320 / 1200"
 
     Health target;
     float shown = 1f;
@@ -36,6 +37,7 @@ public class BossBarUI : MonoBehaviour
             return;
         }
 
+        // patay na: itago agad
         if (target.current <= 0)
         {
             root.SetActive(false);
@@ -44,7 +46,12 @@ public class BossBarUI : MonoBehaviour
         }
 
         float f = Mathf.Clamp01((float)target.current / target.maxHealth);
+        f = Mathf.Max(f, 0.02f);   // may kaunting kita hangga't buhay
+
         shown = Mathf.Lerp(shown, f, 1f - Mathf.Exp(-10f * Time.unscaledDeltaTime));
         slider.value = shown;
+
+        if (hpText != null)
+            hpText.text = target.current + " / " + target.maxHealth;
     }
 }
